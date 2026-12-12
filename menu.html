@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Menü - Lilyum Kafe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="ust-cubuk">
+    <div class="kap ust-cubuk-icerik">
+
+      <a href="./index.html" class="marka-adi">
+        Lilyum Kafe
+      </a>
+
+      <div class="ust-kontroller">
+
+        <button type="button" id="tema-butonu" class="buton-ikincil">
+          Koyu tema
+        </button>
+
+        <button
+          type="button"
+          id="menu-butonu"
+          class="buton-ikincil mobil-menu-btn"
+          aria-expanded="false">
+          ≡ Sayfalar
+        </button>
+
+        <nav id="ana-gezinme" class="gezinme">
+          <a href="./index.html">Ana Sayfa</a>
+          <a href="./menu.html" class="aktif">Menü (<span data-menu-adet>16</span>)</a>
+          <a href="./hakkimizda.html">Hakkımızda</a>
+          <a href="./iletisim.html">İletişim</a>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- BAŞLIK -->
+    <section class="kap bolum">
+
+      <div class="bolum-baslik-satiri">
+        <h1>Menümüz</h1>
+        <p id="acik-kapali-rozet" class="rozet rozet-acik">
+          Açık · 08.00 – 23.00
+        </p>
+      </div>
+
+      <p class="aciklama">
+        Toplam <strong data-menu-adet>16</strong> lezzet seni bekliyor.
+      </p>
+
+      <input
+        type="search"
+        id="urun-arama"
+        placeholder="Ürün ara..."
+        aria-label="Ürün ara">
+
+      <div class="filtre-alani">
+        <button type="button" class="filtre-btn buton-ana" data-kategori="Tümü">Tümü</button>
+        <button type="button" class="filtre-btn buton-ikincil" data-kategori="Kahve">Kahve</button>
+        <button type="button" class="filtre-btn buton-ikincil" data-kategori="Soğuk İçecek">Soğuk İçecek</button>
+        <button type="button" class="filtre-btn buton-ikincil" data-kategori="Tatlı">Tatlı</button>
+        <button type="button" class="filtre-btn buton-ikincil" data-kategori="Atıştırmalık">Atıştırmalık</button>
+      </div>
+
+    </section>
+
+
+    <!-- ÜRÜNLER -->
+    <section class="kap bolum">
+      <div id="menu-listesi" class="urun-izgara"></div>
+    </section>
+
+
+    <!-- FAVORİLERİM -->
+    <section class="kap bolum favoriler-bolumu">
+
+      <div class="bolum-baslik-satiri">
+        <h2>♡ Favorilerim</h2>
+      </div>
+
+      <p class="aciklama">En sevdiğin Lilyum lezzetleri burada.</p>
+
+      <div id="favori-listesi" class="urun-izgara"></div>
+
+    </section>
+
+
+    <!-- SEPETİM -->
+    <section class="kap bolum">
+
+      <div class="bolum-baslik-satiri">
+        <h2>Sepetim</h2>
+        <!-- depolama.js'deki sepetSayaciniGuncelle hangi id'yi arıyorsa onu yaz -->
+        <span class="rozet">Sepet: <span id="sepet-sayaci">0</span></span>
+      </div>
+
+      <div id="sepet-icerik"></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ALT BİLGİ -->
+  <footer class="alt-bilgi">
+
+    <div class="kap alt-bilgi-icerik">
+
+      <p><strong>Lilyum Kafe</strong></p>
+
+      <p>
+        <strong>Adres:</strong>
+        Saray Mah. Atatürk Cad. Sahil Yolu No: 42,
+        Alanya / Antalya
+      </p>
+
+      <p>
+        <strong>Çalışma Saatleri:</strong>
+        Her gün 08.00 – 23.00
+      </p>
+
+      <p class="kimlik-satiri">
+        BPR103 Ödev 1 | Bürge Dağ | 260053020
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script type="module">
+    import {
+      kimlikYazdir,
+      temaKur,
+      mobilMenuKur,
+      saatDurumuGuncelle,
+      menuSayisiGuncelle
+    } from "./js/ortak.js";
+
+    kimlikYazdir();
+    temaKur();
+    mobilMenuKur();
+    saatDurumuGuncelle();
+    menuSayisiGuncelle(16);
+  </script>
+
+  <script type="module" src="./js/menu.js"></script>
+
+</body>
+</html>
