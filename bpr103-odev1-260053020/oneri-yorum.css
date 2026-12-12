@@ -1,0 +1,247 @@
+/* oneri-yorum.css
+   Günün Önerisi (fotoğraflı) ve Müşteri Memnuniyeti bölümleri.
+   index.html'de style.css'ten SONRA eklenmeli. */
+
+/* ===== GÜNÜN ÖNERİSİ ===== */
+.oneri-kart {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.oneri-kart.degisiyor {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.oneri-gorseller {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.oneri-urun {
+  flex: 1;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+.oneri-urun img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(217, 79, 124, .18);
+  transition: transform .3s ease;
+}
+
+.oneri-urun img:hover {
+  transform: scale(1.03);
+}
+
+.oneri-urun figcaption {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: .95rem;
+}
+
+.oneri-urun figcaption span {
+  display: block;
+  margin-top: 2px;
+  font-weight: 500;
+  color: #d94f7c;
+}
+
+.oneri-arti {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  color: #fff;
+  background: #d94f7c;
+  border-radius: 50%;
+  box-shadow: 0 6px 14px rgba(217, 79, 124, .35);
+}
+
+.oneri-bilgi h3 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.oneri-fiyat {
+  margin: 14px 0 18px;
+}
+
+.oneri-fiyat strong {
+  color: #d94f7c;
+  font-size: 1.2rem;
+}
+
+/* ===== MÜŞTERİ MEMNUNİYETİ ===== */
+.yorum-ozet {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.ozet-puan {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 3.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #d94f7c;
+}
+
+.yildiz-satir {
+  display: flex;
+  gap: 2px;
+  font-size: 1.1rem;
+}
+
+.yildiz-satir.buyuk {
+  font-size: 1.5rem;
+}
+
+.yildiz {
+  color: #ecd2db;
+}
+
+.yildiz.dolu {
+  color: #f2a93b;
+}
+
+.yorum-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.yorum-kart {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.yorum-kart:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(217, 79, 124, .16);
+}
+
+.yorum-ust {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.yorum-avatar {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #f08fb0, #d94f7c);
+  border-radius: 50%;
+}
+
+.yorum-metin {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.yorum-urun {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 4px 12px;
+  font-size: .82rem;
+  font-weight: 600;
+  color: #b23a64;
+  background: #fde4ec;
+  border-radius: 999px;
+}
+
+/* ===== PUAN VER ===== */
+.puan-kutu {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.puan-kutu h3 {
+  margin: 0 0 6px;
+}
+
+.puan-yildizlar {
+  display: inline-flex;
+  flex-direction: row-reverse; /* üzerine gelince soldakiler de dolsun diye */
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.puan-yildiz {
+  padding: 0 4px;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: #ecd2db;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform .15s ease, color .15s ease;
+}
+
+.puan-yildiz:hover,
+.puan-yildiz:hover ~ .puan-yildiz,
+.puan-yildiz.secili {
+  color: #f2a93b;
+}
+
+.puan-yildiz:hover {
+  transform: scale(1.2);
+}
+
+/* ===== KOYU TEMA ===== */
+.koyu-tema .yildiz {
+  color: #5a3b47;
+}
+
+.koyu-tema .yildiz.dolu {
+  color: #f2a93b;
+}
+
+.koyu-tema .yorum-urun {
+  color: #f6b9cd;
+  background: rgba(217, 79, 124, .2);
+}
+
+.koyu-tema .puan-yildiz {
+  color: #5a3b47;
+}
+
+.koyu-tema .puan-yildiz:hover,
+.koyu-tema .puan-yildiz:hover ~ .puan-yildiz,
+.koyu-tema .puan-yildiz.secili {
+  color: #f2a93b;
+}
+
+/* ===== TELEFON ===== */
+@media (max-width: 760px) {
+  .oneri-kart {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .yorum-ozet {
+    gap: 14px;
+  }
+
+  .ozet-puan {
+    font-size: 3rem;
+  }
+}

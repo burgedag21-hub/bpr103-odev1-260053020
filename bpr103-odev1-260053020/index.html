@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ana Sayfa - Lilyum Kafe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script src="./js/acilis.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="karsilama.css">
+  <link rel="stylesheet" href="oneri-yorum.css">
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="ust-cubuk">
+    <div class="kap ust-cubuk-icerik">
+
+      <a href="./index.html" class="marka-adi">
+        Lilyum Kafe
+      </a>
+
+      <div class="ust-kontroller">
+
+        <button type="button" id="tema-butonu" class="buton-ikincil">
+          Koyu tema
+        </button>
+
+        <button
+          type="button"
+          id="menu-butonu"
+          class="buton-ikincil mobil-menu-btn"
+          aria-expanded="false">
+          ≡ Sayfalar
+        </button>
+
+        <nav id="ana-gezinme" class="gezinme">
+          <a href="./index.html" class="aktif">Ana Sayfa</a>
+          <a href="./menu.html">Menü (16)</a>
+          <a href="./hakkimizda.html">Hakkımızda</a>
+          <a href="./iletisim.html">İletişim</a>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- KARŞILAMA -->
+    <section class="karsilama">
+
+      <div class="karsilama-kutu">
+
+        <p id="acik-kapali-rozet" class="rozet rozet-acik">
+          Açık · 08.00 – 23.00
+        </p>
+
+        <h1>Lilyum Kafe</h1>
+
+        <p class="slogan">
+          Alanya'nın gün batımında taze kahveler
+          ve tatlı molaları.
+        </p>
+
+        <div class="karsilama-butonlar">
+
+          <a href="./menu.html" class="buton-ana">
+            Menüyü İncele
+          </a>
+
+          <a href="./iletisim.html" class="buton-ikincil">
+            İletişim
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- NEDEN BİZ -->
+    <section class="kap bolum">
+
+      <div class="bolum-baslik-satiri">
+        <h2>Neden Lilyum Kafe?</h2>
+      </div>
+
+      <div class="neden-biz-liste">
+
+        <article class="kart">
+          <h3>☕ Günlük Taze Kavrum</h3>
+          <p class="aciklama">
+            Özenle seçilmiş kahve çekirdekleri
+            her gün taze demlenir.
+          </p>
+        </article>
+
+        <article class="kart">
+          <h3>🌊 Sahil Atmosferi</h3>
+          <p class="aciklama">
+            Alanya sahilinde ferah ve sıcak
+            bir buluşma noktası.
+          </p>
+        </article>
+
+        <article class="kart">
+          <h3>🍰 Ev Yapımı Tatlılar</h3>
+          <p class="aciklama">
+            Her gün taze hazırlanan tatlı
+            ve atıştırmalık çeşitleri.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- GÜNÜN ÖNERİSİ -->
+    <section class="kap bolum">
+      <div class="bolum-baslik-satiri">
+        <h2>Günün Önerisi</h2>
+        <button type="button" id="baska-oner-btn" class="buton-ikincil">Başka öner</button>
+      </div>
+
+      <div id="gunun-onerisi-alani" class="kart oneri-kart"></div>
+    </section>
+
+
+    <!-- MÜŞTERİ YORUMLARI -->
+    <section class="kap bolum">
+      <div class="bolum-baslik-satiri">
+        <h2>Müşterilerimiz Ne Diyor?</h2>
+      </div>
+
+      <div id="yorumlar-alani"></div>
+    </section>
+
+
+    <!-- KAFE TANITIMI -->
+    <section class="kap bolum lilyum-tanitim">
+
+      <span class="about-label">
+        A LITTLE MOMENT FOR YOU
+      </span>
+
+      <h2>Küçük mutluluklar, güzel anılar.</h2>
+
+      <p>
+        Bazen ihtiyacın olan tek şey güzel bir kahve,
+        sevdiğin bir tatlı ve kendine ayırdığın biraz zamandır.
+        Lilyum Kafe'de seni bekleyen güzel anları keşfet.
+      </p>
+
+      <a href="./hakkimizda.html" class="buton-ana">
+        Bizi Tanı
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- ALT BİLGİ -->
+  <footer class="alt-bilgi">
+
+    <div class="kap alt-bilgi-icerik">
+
+      <p><strong>Lilyum Kafe</strong></p>
+
+      <p>
+        <strong>Adres:</strong>
+        Saray Mah. Atatürk Cad. Sahil Yolu No: 42,
+        Alanya / Antalya
+      </p>
+
+      <p>
+        <strong>Çalışma Saatleri:</strong>
+        Her gün 08.00 – 23.00
+      </p>
+
+      <p class="kimlik-satiri">
+        BPR103 Ödev 1 | Bürge Dağ | 260053020
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script type="module">
+    import {
+      kimlikYazdir,
+      temaKur,
+      mobilMenuKur,
+      saatDurumuGuncelle,
+      menuSayisiGuncelle
+    } from "./js/ortak.js";
+
+    kimlikYazdir();
+    temaKur();
+    mobilMenuKur();
+    saatDurumuGuncelle();
+    menuSayisiGuncelle(16);
+  </script>
+
+  <script type="module" src="./js/oneri-yorum.js"></script>
+  <script type="module" src="./js/eglence.js"></script>
+
+</body>
+</html>
